@@ -1,5 +1,9 @@
 # GPT-2 Shrek Chaos   
 *A deliberately unhinged fine-tuning, sparsification, and over-quantization experiment*
+Watch the youtube video :
+https://www.youtube.com/watch?v=a7TOameRqoY&lc=UgyGtYllCQmebNPY0iB4AaABAg
+<img width="640" height="420" alt="image" src="https://github.com/user-attachments/assets/4f14304b-2ccd-46cb-a998-ebc03fd0b291" />
+
 
 This notebook fine-tunes **GPT-2** on a small custom meme-style corpus (Shrek text + shitposts), then **brutally compresses it** using:
 - 4-bit quantization (bitsandbytes)
